@@ -1,0 +1,1971 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Mrs Juliana | Sky is the Limit</title>
+
+  <meta name="description"
+        content="Learn Romanian, English, French and Spanish online with Mrs Juliana. Personalized language lessons for children and adults worldwide.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    :root {
+      --blue: #4f7894;
+      --dark-blue: #29475a;
+      --cream: #f7f0e4;
+      --light-blue: #eaf2f5;
+      --white: #ffffff;
+      --text: #263640;
+      --muted: #66757d;
+      --border: #dfe7e9;
+      --shadow: 0 15px 45px rgba(41, 71, 90, 0.10);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "DM Sans", sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* =========================
+       NAVIGATION
+    ========================== */
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(223,231,233,0.7);
+    }
+
+    .nav-container {
+      max-width: 1180px;
+      margin: auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-symbol {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--cream);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--blue);
+      font-family: "Playfair Display", serif;
+      font-size: 19px;
+      font-weight: 600;
+      border: 1px solid #eadfce;
+    }
+
+    .logo-text {
+      line-height: 1.1;
+    }
+
+    .logo-name {
+      font-family: "Playfair Display", serif;
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .logo-tagline {
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--blue);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--blue);
+    }
+
+    .nav-button {
+      background: var(--blue);
+      color: white !important;
+      padding: 11px 19px;
+      border-radius: 30px;
+    }
+
+    .nav-button:hover {
+      background: var(--dark-blue);
+    }
+
+    /* =========================
+       BOTANICAL DECORATION
+    ========================== */
+
+    .botanical {
+      position: absolute;
+      opacity: 0.25;
+      color: var(--blue);
+      pointer-events: none;
+    }
+
+    .botanical svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    /* =========================
+       HERO
+    ========================== */
+
+    .hero {
+      min-height: 680px;
+      background:
+        radial-gradient(circle at 80% 20%, rgba(79,120,148,0.10), transparent 30%),
+        var(--cream);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-container {
+      max-width: 1180px;
+      width: 100%;
+      margin: auto;
+      padding: 80px 24px;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .eyebrow {
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(48px, 6vw, 76px);
+      line-height: 1.04;
+      font-weight: 600;
+      color: var(--dark-blue);
+      margin-bottom: 22px;
+    }
+
+    .hero h1 span {
+      color: var(--blue);
+    }
+
+    .hero-subtitle {
+      font-size: 21px;
+      line-height: 1.5;
+      max-width: 650px;
+      margin-bottom: 18px;
+    }
+
+    .hero-description {
+      color: var(--muted);
+      max-width: 600px;
+      margin-bottom: 30px;
+      font-size: 16px;
+    }
+
+    .language-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-bottom: 32px;
+    }
+
+    .language-pill {
+      background: rgba(255,255,255,0.75);
+      border: 1px solid #e4ddd1;
+      padding: 8px 13px;
+      border-radius: 30px;
+      font-size: 13px;
+    }
+
+    .cta-row {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 24px;
+      border-radius: 30px;
+      font-weight: 700;
+      font-size: 14px;
+      transition: 0.25s ease;
+    }
+
+    .button-primary {
+      background: var(--blue);
+      color: white;
+      box-shadow: 0 10px 25px rgba(79,120,148,0.22);
+    }
+
+    .button-primary:hover {
+      transform: translateY(-2px);
+      background: var(--dark-blue);
+    }
+
+    .button-secondary {
+      background: white;
+      color: var(--dark-blue);
+      border: 1px solid var(--border);
+    }
+
+    .button-secondary:hover {
+      border-color: var(--blue);
+    }
+
+    .price-note {
+      margin-top: 14px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* HERO PHOTO PLACEHOLDER */
+
+    .hero-photo {
+      position: relative;
+      z-index: 2;
+    }
+
+    .photo-frame {
+      aspect-ratio: 4 / 5;
+      max-width: 440px;
+      margin-left: auto;
+      border-radius: 220px 220px 35px 35px;
+      background: var(--light-blue);
+      border: 10px solid rgba(255,255,255,0.75);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .photo-placeholder {
+      width: 100%;
+      height: 100%;
+      min-height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 30px;
+      color: var(--blue);
+      background:
+        linear-gradient(rgba(234,242,245,0.75), rgba(247,240,228,0.75));
+    }
+
+    .photo-placeholder strong {
+      font-family: "Playfair Display", serif;
+      font-size: 28px;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .photo-placeholder p {
+      font-size: 13px;
+    }
+
+    /* =========================
+       SECTIONS
+    ========================== */
+
+    section {
+      padding: 100px 24px;
+    }
+
+    .section-container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section-heading {
+      max-width: 700px;
+      margin-bottom: 55px;
+    }
+
+    .section-heading.center {
+      text-align: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .section-label {
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-family: "Playfair Display", serif;
+      color: var(--dark-blue);
+      font-size: clamp(36px, 5vw, 52px);
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    /* =========================
+       PHILOSOPHY
+    ========================== */
+
+    .philosophy {
+      background: white;
+    }
+
+    .philosophy-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .philosophy-card {
+      padding: 30px 24px;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      background: white;
+      transition: 0.25s ease;
+    }
+
+    .philosophy-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow);
+    }
+
+    .card-icon {
+      font-size: 30px;
+      margin-bottom: 17px;
+    }
+
+    .philosophy-card h3 {
+      font-family: "Playfair Display", serif;
+      font-size: 23px;
+      color: var(--dark-blue);
+      margin-bottom: 9px;
+    }
+
+    .philosophy-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .quote {
+      text-align: center;
+      max-width: 800px;
+      margin: 65px auto 0;
+      padding: 35px;
+      background: var(--cream);
+      border-radius: 25px;
+      font-family: "Playfair Display", serif;
+      font-size: 26px;
+      color: var(--dark-blue);
+    }
+
+    /* =========================
+       LANGUAGES
+    ========================== */
+
+    .languages {
+      background: var(--light-blue);
+    }
+
+    .language-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr 1fr 1fr;
+      gap: 18px;
+    }
+
+    .language-card {
+      background: white;
+      padding: 30px 25px;
+      border-radius: 24px;
+      border: 1px solid rgba(79,120,148,0.10);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .language-card.featured {
+      background: var(--dark-blue);
+      color: white;
+    }
+
+    .language-card .flag {
+      font-size: 38px;
+      margin-bottom: 15px;
+    }
+
+    .language-card h3 {
+      font-family: "Playfair Display", serif;
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .language-card p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .language-card.featured p {
+      color: #dbe7ec;
+    }
+
+    .language-card a {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--blue);
+    }
+
+    .language-card.featured a {
+      color: white;
+    }
+
+    .featured-label {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      font-size: 9px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      background: rgba(255,255,255,0.13);
+      padding: 6px 9px;
+      border-radius: 20px;
+    }
+
+    /* =========================
+       HOW IT WORKS
+    ========================== */
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 15px;
+    }
+
+    .step {
+      text-align: center;
+      padding: 20px 10px;
+    }
+
+    .step-number {
+      width: 42px;
+      height: 42px;
+      margin: auto auto 15px;
+      border-radius: 50%;
+      background: var(--cream);
+      color: var(--blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+    }
+
+    .step h3 {
+      font-family: "Playfair Display", serif;
+      color: var(--dark-blue);
+      margin-bottom: 7px;
+    }
+
+    .step p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* =========================
+       DISCOVERY LESSON
+    ========================== */
+
+    .discovery {
+      background: var(--cream);
+    }
+
+    .discovery-box {
+      max-width: 950px;
+      margin: auto;
+      background: white;
+      border-radius: 35px;
+      padding: 60px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .discovery-list {
+      list-style: none;
+      margin-top: 25px;
+    }
+
+    .discovery-list li {
+      margin-bottom: 15px;
+      padding-left: 27px;
+      position: relative;
+      color: var(--muted);
+    }
+
+    .discovery-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--blue);
+      font-weight: bold;
+    }
+
+    .price-card {
+      background: var(--dark-blue);
+      color: white;
+      padding: 40px;
+      border-radius: 28px;
+      text-align: center;
+    }
+
+    .price-card .small {
+      font-size: 13px;
+      opacity: 0.8;
+      margin-bottom: 7px;
+    }
+
+    .price {
+      font-family: "Playfair Display", serif;
+      font-size: 55px;
+      margin-bottom: 10px;
+    }
+
+    .price-card p {
+      font-size: 13px;
+      opacity: 0.85;
+      margin-bottom: 25px;
+    }
+
+    /* =========================
+       LESSON STRUCTURE
+    ========================== */
+
+    .lesson {
+      background: white;
+    }
+
+    .lesson-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .timeline {
+      border-left: 2px solid #dce7eb;
+      padding-left: 30px;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 25px;
+    }
+
+    .timeline-item::before {
+      content: "";
+      width: 11px;
+      height: 11px;
+      background: var(--blue);
+      border-radius: 50%;
+      position: absolute;
+      left: -36px;
+      top: 7px;
+    }
+
+    .timeline-item strong {
+      color: var(--dark-blue);
+    }
+
+    .timeline-item p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .mistakes-box {
+      background: var(--light-blue);
+      padding: 45px;
+      border-radius: 30px;
+    }
+
+    .mistakes-box h3 {
+      font-family: "Playfair Display", serif;
+      font-size: 31px;
+      color: var(--dark-blue);
+      margin-bottom: 15px;
+    }
+
+    .mistakes-box p {
+      color: var(--muted);
+    }
+
+    /* =========================
+       PACKAGES
+    ========================== */
+
+    .packages {
+      background: var(--light-blue);
+    }
+
+    .package-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .package {
+      background: white;
+      padding: 35px;
+      border-radius: 25px;
+      border: 1px solid var(--border);
+    }
+
+    .package.featured {
+      border: 2px solid var(--blue);
+      transform: translateY(-8px);
+      box-shadow: var(--shadow);
+    }
+
+    .package h3 {
+      font-family: "Playfair Display", serif;
+      color: var(--dark-blue);
+      font-size: 27px;
+      margin-bottom: 7px;
+    }
+
+    .package .frequency {
+      color: var(--blue);
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .package p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 25px;
+    }
+
+    /* =========================
+       ABOUT
+    ========================== */
+
+    .about {
+      background: var(--cream);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .about-photo {
+      min-height: 450px;
+      border-radius: 30px;
+      background: var(--light-blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 30px;
+      color: var(--blue);
+    }
+
+    .about-content p {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .credentials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 25px;
+    }
+
+    .credential {
+      padding: 9px 13px;
+      background: white;
+      border-radius: 20px;
+      font-size: 12px;
+      border: 1px solid #e7dfd1;
+    }
+
+    /* =========================
+       TESTIMONIALS
+    ========================== */
+
+    .testimonials {
+      background: white;
+    }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .testimonial {
+      padding: 35px;
+      background: var(--light-blue);
+      border-radius: 25px;
+    }
+
+    .stars {
+      color: var(--blue);
+      letter-spacing: 3px;
+      margin-bottom: 15px;
+    }
+
+    .testimonial blockquote {
+      font-family: "Playfair Display", serif;
+      font-size: 21px;
+      color: var(--dark-blue);
+      margin-bottom: 20px;
+    }
+
+    .testimonial-author {
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    /* =========================
+       FAQ
+    ========================== */
+
+    .faq {
+      background: var(--cream);
+    }
+
+    .faq-list {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    details {
+      background: white;
+      margin-bottom: 12px;
+      border-radius: 15px;
+      padding: 20px 24px;
+      border: 1px solid #eadfce;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--dark-blue);
+    }
+
+    details p {
+      margin-top: 13px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* =========================
+       FINAL CTA
+    ========================== */
+
+    .final-cta {
+      background: var(--dark-blue);
+      color: white;
+      text-align: center;
+      padding: 110px 24px;
+    }
+
+    .final-cta h2 {
+      color: white;
+      max-width: 700px;
+      margin: auto auto 20px;
+    }
+
+    .final-cta p {
+      max-width: 600px;
+      margin: 0 auto 30px;
+      color: #dbe7ec;
+    }
+
+    .final-cta .button-primary {
+      background: white;
+      color: var(--dark-blue);
+    }
+
+    /* =========================
+       FOOTER
+    ========================== */
+
+    footer {
+      background: #1e3441;
+      color: white;
+      padding: 40px 24px;
+    }
+
+    .footer-container {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .footer-brand {
+      font-family: "Playfair Display", serif;
+      font-size: 22px;
+    }
+
+    .footer-small {
+      color: #b8c8cf;
+      font-size: 12px;
+      margin-top: 5px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+      font-size: 13px;
+    }
+
+    .footer-links a:hover {
+      color: #c9dce5;
+    }
+
+    /* =========================
+       MOBILE
+    ========================== */
+
+    @media (max-width: 900px) {
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero-container,
+      .lesson-grid,
+      .about-grid,
+      .discovery-box {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: auto;
+      }
+
+      .hero-container {
+        padding-top: 65px;
+        padding-bottom: 65px;
+      }
+
+      .hero-photo {
+        order: -1;
+      }
+
+      .photo-frame {
+        margin: auto;
+        max-width: 340px;
+      }
+
+      .philosophy-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .language-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .steps {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .package-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin: auto;
+      }
+
+      .package.featured {
+        transform: none;
+      }
+
+      .discovery-box {
+        padding: 35px;
+      }
+
+      .about-photo {
+        min-height: 350px;
+      }
+    }
+
+    @media (max-width: 600px) {
+
+      section {
+        padding: 75px 20px;
+      }
+
+      .nav-container {
+        padding: 13px 18px;
+      }
+
+      .hero-container {
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+
+      h1 {
+        font-size: 46px;
+      }
+
+      .hero-subtitle {
+        font-size: 18px;
+      }
+
+      .philosophy-grid,
+      .language-grid,
+      .steps,
+      .testimonial-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .quote {
+        font-size: 21px;
+        padding: 25px;
+      }
+
+      .discovery-box {
+        padding: 25px;
+      }
+
+      .price-card {
+        padding: 30px 20px;
+      }
+
+      .footer-container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .footer-links {
+        flex-wrap: wrap;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<!-- =========================
+     NAVIGATION
+========================== -->
+
+<nav>
+  <div class="nav-container">
+
+    <a href="#home" class="logo">
+
+      <div class="logo-symbol">
+        MJ
+      </div>
+
+      <div class="logo-text">
+        <div class="logo-name">Mrs Juliana</div>
+        <div class="logo-tagline">Sky is the Limit</div>
+      </div>
+
+    </a>
+
+    <div class="nav-links">
+      <a href="#languages">Languages</a>
+      <a href="#method">How it works</a>
+      <a href="#about">About</a>
+      <a href="#prices">Prices</a>
+
+      <a href="#book" class="nav-button">
+        Book a lesson
+      </a>
+    </div>
+
+  </div>
+</nav>
+
+
+<!-- =========================
+     HERO
+========================== -->
+
+<section class="hero" id="home">
+
+  <div class="hero-container">
+
+    <div class="hero-content">
+
+      <div class="eyebrow">
+        Learn · Practice · Connect
+      </div>
+
+      <h1>
+        Learn languages by doing,
+        <span>making mistakes</span>,
+        and taking it to the next level.
+      </h1>
+
+      <p class="hero-subtitle">
+        Personalized online language lessons for real-world communication.
+      </p>
+
+      <p class="hero-description">
+        I help beginners and experienced learners improve their speaking,
+        listening, reading and writing in Romanian, English, French and Spanish.
+      </p>
+
+      <div class="language-pills">
+        <span class="language-pill">🇷🇴 Romanian</span>
+        <span class="language-pill">🇬🇧 English</span>
+        <span class="language-pill">🇫🇷 French</span>
+        <span class="language-pill">🇪🇸 Spanish</span>
+      </div>
+
+      <div class="cta-row">
+
+        <a href="#book" class="button button-primary">
+          Let's meet & discover your language →
+        </a>
+
+        <a href="#method" class="button button-secondary">
+          See how I teach
+        </a>
+
+      </div>
+
+      <div class="price-note">
+        Discovery lesson from €5–10 · Online · Worldwide
+      </div>
+
+    </div>
+
+
+    <div class="hero-photo">
+
+      <div class="photo-frame">
+
+        <!-- Replace this placeholder with your photo later -->
+
+        <div class="photo-placeholder">
+
+          <div>
+            <strong>Mrs Juliana</strong>
+
+            <p>
+              Your photo goes here.<br>
+              A natural, warm portrait works beautifully for this brand.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     PHILOSOPHY
+========================== -->
+
+<section class="philosophy">
+
+  <div class="section-container">
+
+    <div class="section-heading center">
+
+      <div class="section-label">
+        My philosophy
+      </div>
+
+      <h2>
+        Language is meant to be lived.
+      </h2>
+
+      <p>
+        Learning isn't only about memorizing rules.
+        It's about having the courage to use the language.
+      </p>
+
+    </div>
+
+
+    <div class="philosophy-grid">
+
+      <div class="philosophy-card">
+
+        <div class="card-icon">🗣️</div>
+
+        <h3>Speak</h3>
+
+        <p>
+          Start communicating from the beginning and build confidence through practice.
+        </p>
+
+      </div>
+
+
+      <div class="philosophy-card">
+
+        <div class="card-icon">🎧</div>
+
+        <h3>Listen</h3>
+
+        <p>
+          Train your ear with conversations, stories and authentic situations.
+        </p>
+
+      </div>
+
+
+      <div class="philosophy-card">
+
+        <div class="card-icon">📖</div>
+
+        <h3>Understand</h3>
+
+        <p>
+          Read real texts and learn vocabulary that has a purpose in your life.
+        </p>
+
+      </div>
+
+
+      <div class="philosophy-card">
+
+        <div class="card-icon">🌍</div>
+
+        <h3>Connect</h3>
+
+        <p>
+          Take what you learn outside the lesson and into the real world.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="quote">
+
+      “Make mistakes. Learn from them. Keep going.”
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     LANGUAGES
+========================== -->
+
+<section class="languages" id="languages">
+
+  <div class="section-container">
+
+    <div class="section-heading">
+
+      <div class="section-label">
+        Languages
+      </div>
+
+      <h2>
+        Four languages. One real-world approach.
+      </h2>
+
+      <p>
+        Choose the language you need — and learn it in a way that fits your goals,
+        personality and everyday life.
+      </p>
+
+    </div>
+
+
+    <div class="language-grid">
+
+
+      <div class="language-card featured">
+
+        <div class="featured-label">
+          Flagship
+        </div>
+
+        <div class="flag">🇷🇴</div>
+
+        <h3>Romanian</h3>
+
+        <p>
+          Learn Romanian from zero or take your existing skills further.
+          Lessons can be taught through English, French or Spanish.
+        </p>
+
+        <a href="#book">
+          Explore Romanian →
+        </a>
+
+      </div>
+
+
+      <div class="language-card">
+
+        <div class="flag">🇬🇧</div>
+
+        <h3>English</h3>
+
+        <p>
+          Build confidence in speaking, listening, reading and writing.
+        </p>
+
+        <a href="#book">
+          Learn English →
+        </a>
+
+      </div>
+
+
+      <div class="language-card">
+
+        <div class="flag">🇫🇷</div>
+
+        <h3>French</h3>
+
+        <p>
+          Develop practical communication skills and become more comfortable speaking.
+        </p>
+
+        <a href="#book">
+          Learn French →
+        </a>
+
+      </div>
+
+
+      <div class="language-card">
+
+        <div class="flag">🇪🇸</div>
+
+        <h3>Spanish</h3>
+
+        <p>
+          Practice useful Spanish for everyday conversations and real situations.
+        </p>
+
+        <a href="#book">
+          Learn Spanish →
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     METHOD
+========================== -->
+
+<section id="method">
+
+  <div class="section-container">
+
+    <div class="section-heading center">
+
+      <div class="section-label">
+        How we learn
+      </div>
+
+      <h2>
+        A lesson with structure — and room to breathe.
+      </h2>
+
+      <p>
+        Every lesson has direction, but real communication doesn't always follow a script.
+      </p>
+
+    </div>
+
+
+    <div class="steps">
+
+      <div class="step">
+        <div class="step-number">01</div>
+        <h3>Warm up</h3>
+        <p>Connect, review and get into the language.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">02</div>
+        <h3>Vocabulary</h3>
+        <p>Learn useful words connected to your goals.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">03</div>
+        <h3>Conversation</h3>
+        <p>Use the language instead of only studying it.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">04</div>
+        <h3>Grammar</h3>
+        <p>Understand the patterns you actually need.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">05</div>
+        <h3>Practice</h3>
+        <p>Games, activities, challenges and spontaneous learning.</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     DISCOVERY LESSON
+========================== -->
+
+<section class="discovery" id="book">
+
+  <div class="discovery-box">
+
+    <div>
+
+      <div class="section-label">
+        Start here
+      </div>
+
+      <h2>
+        Let's meet & discover your language.
+      </h2>
+
+      <p>
+        Your first lesson isn't an exam.
+        It's a chance for us to meet, discover your goals and experience
+        how I teach.
+      </p>
+
+      <ul class="discovery-list">
+
+        <li>Get to know each other</li>
+
+        <li>Discover your current level</li>
+
+        <li>Identify your language goals</li>
+
+        <li>Try a short personalized activity</li>
+
+        <li>Create a direction for your learning</li>
+
+      </ul>
+
+    </div>
+
+
+    <div class="price-card">
+
+      <div class="small">
+        Discovery lesson
+      </div>
+
+      <div class="price">
+        €5–10
+      </div>
+
+      <p>
+        Online · Personalized · Worldwide
+      </p>
+
+      <!-- Replace # with your booking link -->
+
+      <a href="#" class="button button-primary">
+        Book my discovery lesson
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     LESSON
+========================== -->
+
+<section class="lesson">
+
+  <div class="section-container">
+
+    <div class="lesson-grid">
+
+      <div>
+
+        <div class="section-label">
+          A typical lesson
+        </div>
+
+        <h2>
+          Practice first. Perfect later.
+        </h2>
+
+        <p style="color:var(--muted); margin-bottom:30px;">
+          A 60-minute lesson can be structured like this,
+          but we leave space for spontaneous learning too.
+        </p>
+
+
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <strong>5 min · Warm-up</strong>
+            <p>Check in and activate what you already know.</p>
+          </div>
+
+          <div class="timeline-item">
+            <strong>10 min · Vocabulary</strong>
+            <p>Useful language connected to your topic.</p>
+          </div>
+
+          <div class="timeline-item">
+            <strong>15 min · Conversation</strong>
+            <p>Use the language and experiment.</p>
+          </div>
+
+          <div class="timeline-item">
+            <strong>10 min · Grammar</strong>
+            <p>Make sense of the language you're using.</p>
+          </div>
+
+          <div class="timeline-item">
+            <strong>10 min · Interactive activity</strong>
+            <p>Games, challenges, stories or real-life situations.</p>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="mistakes-box">
+
+        <h3>
+          And sometimes...
+        </h3>
+
+        <p>
+          We throw the plan away.
+        </p>
+
+        <br>
+
+        <p>
+          Because real communication isn't predictable.
+          Maybe you made an interesting mistake.
+          Maybe you have a story to tell.
+          Maybe we find a song, video or conversation worth exploring.
+        </p>
+
+        <br>
+
+        <p>
+          <strong>
+            We learn from what happens naturally.
+          </strong>
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     PACKAGES
+========================== -->
+
+<section class="packages" id="prices">
+
+  <div class="section-container">
+
+    <div class="section-heading center">
+
+      <div class="section-label">
+        Learn at your rhythm
+      </div>
+
+      <h2>
+        Choose your learning rhythm.
+      </h2>
+
+      <p>
+        Start small or create a regular routine.
+        Your exact package can be personalized around your goals.
+      </p>
+
+    </div>
+
+
+    <div class="package-grid">
+
+      <div class="package">
+
+        <h3>Start</h3>
+
+        <div class="frequency">
+          1 lesson / week
+        </div>
+
+        <p>
+          For learners who want steady progress
+          while fitting language learning into a busy life.
+        </p>
+
+        <a href="#book" class="button button-secondary">
+          Get started
+        </a>
+
+      </div>
+
+
+      <div class="package featured">
+
+        <h3>Grow</h3>
+
+        <div class="frequency">
+          2 lessons / week
+        </div>
+
+        <p>
+          For learners who want to build momentum,
+          confidence and consistency.
+        </p>
+
+        <a href="#book" class="button button-primary">
+          Choose Grow
+        </a>
+
+      </div>
+
+
+      <div class="package">
+
+        <h3>Immersion</h3>
+
+        <div class="frequency">
+          3 lessons / week
+        </div>
+
+        <p>
+          For learners with a specific goal
+          who want more frequent practice.
+        </p>
+
+        <a href="#book" class="button button-secondary">
+          Get started
+        </a>
+
+      </div>
+
+    </div>
+
+    <p style="text-align:center; margin-top:25px; color:var(--muted); font-size:13px;">
+      Launch lesson rate: €15–20/hour · Monthly subscription options available.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     ABOUT
+========================== -->
+
+<section class="about" id="about">
+
+  <div class="section-container">
+
+    <div class="about-grid">
+
+      <div class="about-photo">
+
+        <!-- Replace with your photo -->
+
+        <div>
+          <strong style="font-family:'Playfair Display'; font-size:28px;">
+            Juliana
+          </strong>
+
+          <p style="margin-top:10px;">
+            Your professional photo goes here.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="about-content">
+
+        <div class="section-label">
+          Meet Juliana
+        </div>
+
+        <h2>
+          A teacher, language learner and citizen of the world.
+        </h2>
+
+        <p>
+          I'm Juliana, a Romanian teacher and language tutor who believes
+          that learning becomes meaningful when we take it beyond the textbook.
+        </p>
+
+        <p>
+          My teaching combines structure with spontaneity,
+          encouragement with challenge, and learning with real-life practice.
+        </p>
+
+        <p>
+          Whether you're learning your first words or trying to finally
+          become comfortable speaking, we'll build the lessons around
+          <strong>your goals, your pace and your world.</strong>
+        </p>
+
+
+        <div class="credentials">
+
+          <span class="credential">🇷🇴 Romanian native</span>
+
+          <span class="credential">🌍 International experience</span>
+
+          <span class="credential">👩‍🏫 Teaching experience</span>
+
+          <span class="credential">🧒 Children & adults</span>
+
+          <span class="credential">💻 Online lessons</span>
+
+          <span class="credential">🗣️ Real-world communication</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     TESTIMONIALS
+========================== -->
+
+<section class="testimonials">
+
+  <div class="section-container">
+
+    <div class="section-heading center">
+
+      <div class="section-label">
+        Student voices
+      </div>
+
+      <h2>
+        Learning is better when you feel supported.
+      </h2>
+
+    </div>
+
+
+    <div class="testimonial-grid">
+
+      <div class="testimonial">
+
+        <div class="stars">
+          ★★★★★
+        </div>
+
+        <blockquote>
+          “Your first testimonial will go here.”
+        </blockquote>
+
+        <div class="testimonial-author">
+          Student · Language learner
+        </div>
+
+      </div>
+
+
+      <div class="testimonial">
+
+        <div class="stars">
+          ★★★★★
+        </div>
+
+        <blockquote>
+          “Your second testimonial will go here.”
+        </blockquote>
+
+        <div class="testimonial-author">
+          Student · Language learner
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     FAQ
+========================== -->
+
+<section class="faq">
+
+  <div class="section-container">
+
+    <div class="section-heading center">
+
+      <div class="section-label">
+        Questions
+      </div>
+
+      <h2>
+        Before we meet
+      </h2>
+
+    </div>
+
+
+    <div class="faq-list">
+
+      <details>
+        <summary>Who can take lessons?</summary>
+
+        <p>
+          Children, teenagers and adults are welcome.
+          Lessons can be adapted to beginners and advanced learners.
+        </p>
+
+      </details>
+
+
+      <details>
+        <summary>Do I need to know the language already?</summary>
+
+        <p>
+          Not at all. Beginners are welcome.
+          We start from where you are.
+        </p>
+
+      </details>
+
+
+      <details>
+        <summary>Where do lessons take place?</summary>
+
+        <p>
+          All lessons are online, so you can learn from anywhere in the world.
+        </p>
+
+      </details>
+
+
+      <details>
+        <summary>Can you teach Romanian in another language?</summary>
+
+        <p>
+          Yes. Romanian lessons can be supported through English,
+          French or Spanish depending on your needs.
+        </p>
+
+      </details>
+
+
+      <details>
+        <summary>How much does a lesson cost?</summary>
+
+        <p>
+          My launch rate is €15–20 per hour.
+          The discovery lesson is €5–10.
+          Monthly subscription options are available.
+        </p>
+
+      </details>
+
+
+      <details>
+        <summary>What if I make mistakes?</summary>
+
+        <p>
+          That's part of learning.
+          Mistakes give us something real to work with.
+        </p>
+
+      </details>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     FINAL CTA
+========================== -->
+
+<section class="final-cta">
+
+  <h2>
+    Ready to take your language to the next level?
+  </h2>
+
+  <p>
+    Let's meet, discover your goals and start using the language
+    in a way that feels real to you.
+  </p>
+
+  <a href="#book" class="button button-primary">
+    Let's meet & discover your language →
+  </a>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================== -->
+
+<footer>
+
+  <div class="footer-container">
+
+    <div>
+
+      <div class="footer-brand">
+        Mrs Juliana
+      </div>
+
+      <div class="footer-small">
+        Sky is the Limit · Romanian · English · French · Spanish
+      </div>
+
+    </div>
+
+
+    <div class="footer-links">
+
+      <a href="#languages">Languages</a>
+
+      <a href="#about">About</a>
+
+      <a href="#prices">Prices</a>
+
+      <a href="#book">Book</a>
+
+      <!-- Replace these later -->
+
+      <a href="#">Instagram</a>
+
+    </div>
+
+  </div>
+
+</footer>
+
+
+</body>
+</html>
